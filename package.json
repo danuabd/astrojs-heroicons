@@ -1,0 +1,57 @@
+{
+  "name": "astro-icons",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/generator/generate-components.ts",
+    "prebuild": "npm run generate",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.5",
+    "@astrojs/compiler": "^2.13.0",
+    "@heroicons/react": "^2.2.0",
+    "@types/pascalcase": "^1.0.3",
+    "heroicons": "^2.2.0",
+    "pascalcase": "^2.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "peerDependencies": {
+    "astro": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {},
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./outline": {
+      "import": "./dist/components/Outline/index.js",
+      "types": "./dist/components/Outline/index.d.ts"
+    },
+    "./solid": {
+      "import": "./dist/components/Solid/index.js",
+      "types": "./dist/components/Solid/index.d.ts"
+    },
+    "./mini": {
+      "import": "./dist/components/Mini/index.js",
+      "types": "./dist/components/Mini/index.d.ts"
+    },
+    "./micro": {
+      "import": "./dist/components/Micro/index.js",
+      "types": "./dist/components/Micro/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ]
+}
