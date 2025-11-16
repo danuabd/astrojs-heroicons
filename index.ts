@@ -324,7 +324,7 @@ export {
   WrenchOutline,
   XCircleOutline,
   XMarkOutline,
-} from './components/Outline/index.js';
+} from './src/components/Outline/index.js';
 
 // Solid Icons
 export {
@@ -652,7 +652,7 @@ export {
   WrenchSolid,
   XCircleSolid,
   XMarkSolid,
-} from './components/Solid/index.js';
+} from './src/components/Solid/index.js';
 
 // Mini Icons
 export {
@@ -980,7 +980,7 @@ export {
   WrenchMini,
   XCircleMini,
   XMarkMini,
-} from './components/Mini/index.js';
+} from './src/components/Mini/index.js';
 
 // Micro Icons
 export {
@@ -1300,5 +1300,5 @@ export {
   WrenchMicro,
   XCircleMicro,
   XMarkMicro,
-} from './components/Micro/index.js';
+} from './src/components/Micro/index.js';
 
