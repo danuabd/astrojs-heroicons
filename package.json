@@ -25,30 +25,29 @@
   "peerDependencies": {
     "astro": "^4.0.0 || ^5.0.0"
   },
-  "dependencies": {},
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
     },
     "./outline": {
-      "import": "./dist/components/Outline/index.js",
-      "types": "./dist/components/Outline/index.d.ts"
+      "types": "./dist/src/components/Outline/index.d.ts",
+      "import": "./dist/src/components/Outline/index.js"
     },
     "./solid": {
-      "import": "./dist/components/Solid/index.js",
-      "types": "./dist/components/Solid/index.d.ts"
+      "types": "./dist/src/components/Solid/index.d.ts",
+      "import": "./dist/src/components/Solid/index.js"
     },
     "./mini": {
-      "import": "./dist/components/Mini/index.js",
-      "types": "./dist/components/Mini/index.d.ts"
+      "types": "./dist/src/components/Mini/index.d.ts",
+      "import": "./dist/src/components/Mini/index.js"
     },
     "./micro": {
-      "import": "./dist/components/Micro/index.js",
-      "types": "./dist/components/Micro/index.d.ts"
+      "types": "./dist/src/components/Micro/index.d.ts",
+      "import": "./dist/src/components/Micro/index.js"
     }
   },
   "files": [
