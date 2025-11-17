@@ -40,7 +40,7 @@ const allExports: Record<string, string[]> = {
 
 // Generate components for each icon set
 Object.entries(iconSets).forEach(([type, iconPath]) => {
-  const outputDir = join(process.cwd(), "src", "components", type);
+  const outputDir = join(process.cwd(), "components", type);
   const sourcePath = join(process.cwd(), iconPath);
 
   if (!existsSync(outputDir)) {
@@ -102,7 +102,7 @@ Object.entries(allExports).forEach(([type, icons]) => {
   icons.forEach((icon) => {
     mainIndexContent += `  ${icon},\n`;
   });
-  mainIndexContent += `} from './src/components/${type}/index.js';\n\n`;
+  mainIndexContent += `} from './components/${type}/index.js';\n\n`;
 });
 
 writeFileSync(mainIndexPath, mainIndexContent);

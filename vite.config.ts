@@ -25,10 +25,10 @@ function copyAstroFiles() {
         }
       };
 
-      copyDir("src/components", "dist/src/components");
+      copyDir("components", "dist/components");
 
       // Copy astro.d.ts to dist root
-      copyFileSync("src/astro.d.ts", "dist/astro.d.ts");
+      copyFileSync("astro.d.ts", "dist/astro.d.ts");
 
       console.log("✓ Copied .astro files and type declarations to dist/");
     },
@@ -39,7 +39,7 @@ export default defineConfig({
   plugins: [
     dts({
       insertTypesEntry: true,
-      include: ["src/**/*.ts", "index.ts"],
+      include: ["**/*.ts", "index.ts"],
       outDir: "dist",
     }),
     copyAstroFiles(),
@@ -48,21 +48,18 @@ export default defineConfig({
     lib: {
       entry: {
         index: resolve(__dirname, "index.ts"),
-        "src/components/Outline/index": resolve(
+        "components/Outline/index": resolve(
           __dirname,
-          "src/components/Outline/index.ts"
+          "components/Outline/index.ts"
         ),
-        "src/components/Solid/index": resolve(
+        "components/Solid/index": resolve(
           __dirname,
-          "src/components/Solid/index.ts"
+          "components/Solid/index.ts"
         ),
-        "src/components/Mini/index": resolve(
+        "components/Mini/index": resolve(__dirname, "components/Mini/index.ts"),
+        "components/Micro/index": resolve(
           __dirname,
-          "src/components/Mini/index.ts"
-        ),
-        "src/components/Micro/index": resolve(
-          __dirname,
-          "src/components/Micro/index.ts"
+          "components/Micro/index.ts"
         ),
       },
       formats: ["es"],
