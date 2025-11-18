@@ -1,8 +1,31 @@
 {
-  "name": "astro-icons",
-  "private": true,
+  "name": "astrojs-heroicons",
+  "description": "Typed Astro components for Heroicons with intellisense support and type definitions.",
+  "author": {
+    "name": "Danuka Prasad",
+    "email": "hello@danukaprasad.com"
+  },
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/danuabd/astrojs-heroicons"
+  },
+  "bugs": {
+    "url": "https://github.com/danuabd/astrojs-heroicons/issues"
+  },
+  "keywords": [
+    "astro",
+    "astro components",
+    "heroicons",
+    "astro heroicons",
+    "heroicons for astro",
+    "astro icons"
+  ],
+  "private": false,
   "version": "1.0.0",
   "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "scripts": {
     "generate": "tsx generate-components.ts",
     "prebuild": "npm run generate",
@@ -25,9 +48,6 @@
   "peerDependencies": {
     "astro": "^4.0.0 || ^5.0.0"
   },
-  "main": "./dist/index.js",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -52,5 +72,6 @@
   },
   "files": [
     "dist"
-  ]
+  ],
+  "license": "MIT"
 }

@@ -40,6 +40,7 @@ export default defineConfig({
     dts({
       insertTypesEntry: true,
       include: ["**/*.ts", "index.ts"],
+      exclude: ["generate-components.ts"],
       outDir: "dist",
     }),
     copyAstroFiles(),
@@ -65,7 +66,7 @@ export default defineConfig({
       formats: ["es"],
     },
     rollupOptions: {
-      external: ["astro", "astro:assets", /\.astro$/],
+      external: ["astro", "astro:assets", /\.astro$/, "generate-components.ts"],
       output: {
         preserveModules: true,
         preserveModulesRoot: ".",
