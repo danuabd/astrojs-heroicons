@@ -27,7 +27,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "generate": "tsx generate-components.ts",
+    "generate": "tsx index.ts",
     "prebuild": "npm run generate",
     "build": "vite build",
     "dev": "vite",
@@ -54,20 +54,20 @@
       "import": "./dist/index.js"
     },
     "./outline": {
-      "types": "./dist/src/components/Outline/index.d.ts",
-      "import": "./dist/src/components/Outline/index.js"
+      "types": "./dist/components/Outline/index.d.ts",
+      "import": "./dist/components/Outline/index.js"
     },
     "./solid": {
-      "types": "./dist/src/components/Solid/index.d.ts",
-      "import": "./dist/src/components/Solid/index.js"
+      "types": "./dist/components/Solid/index.d.ts",
+      "import": "./dist/components/Solid/index.js"
     },
     "./mini": {
-      "types": "./dist/src/components/Mini/index.d.ts",
-      "import": "./dist/src/components/Mini/index.js"
+      "types": "./dist/components/Mini/index.d.ts",
+      "import": "./dist/components/Mini/index.js"
     },
     "./micro": {
-      "types": "./dist/src/components/Micro/index.d.ts",
-      "import": "./dist/src/components/Micro/index.js"
+      "types": "./dist/components/Micro/index.d.ts",
+      "import": "./dist/components/Micro/index.js"
     }
   },
   "files": [

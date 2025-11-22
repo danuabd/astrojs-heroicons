@@ -30,6 +30,6 @@
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true
   },
-  "include": ["index.ts", "generate-components.ts", "astro.d.ts", "env.d.ts"],
+  "include": ["src/**/*.ts", "src/**/*.astro", "src/astro.d.ts"],
   "exclude": ["node_modules", "dist"]
 }
